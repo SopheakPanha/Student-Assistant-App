@@ -124,12 +124,12 @@ JWT_SECRET=your_secret_key
 
 ```bash
 # backend
-cd server
+cd backend
 npm run dev
 
 # frontend
-cd client
-npm start
+cd fronted
+npm run dev
 ```
 
 ---

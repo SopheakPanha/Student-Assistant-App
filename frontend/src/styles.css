@@ -212,13 +212,6 @@ button {
   align-items: end;
 }
 
-.welcome-card {
-  background:
-    radial-gradient(circle at top left, rgba(15, 111, 255, 0.12), transparent 26%),
-    radial-gradient(circle at bottom right, rgba(22, 124, 74, 0.12), transparent 24%),
-    linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
-}
-
 .welcome-copy {
   display: grid;
   gap: 10px;
@@ -1028,7 +1021,6 @@ select:disabled {
   .task-card,
   .recommendation-card,
   .dashboard-hero,
-  .welcome-card,
   .focus-card,
   .focus-selector-card,
   .timer-card {

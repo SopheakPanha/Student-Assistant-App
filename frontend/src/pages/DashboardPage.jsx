@@ -59,7 +59,6 @@ function DashboardPage() {
 
   return (
     <section className="page-shell">
-      <section className="card welcome-card">
         <div className="welcome-copy">
           <p className="eyebrow">Student Productivity Dashboard</p>
           <h2>{getGreetingMessage(user?.name)}</h2>
@@ -68,7 +67,6 @@ function DashboardPage() {
             momentum with the planner below.
           </p>
         </div>
-      </section>
 
       <div className="page-header dashboard-heading">
         <div>
